@@ -4,7 +4,7 @@ build-backend = "flit_core.buildapi"
 
 [project]
 name = "boring-math-probability-distributions"
-version = "1.1.0"
+version = "5.0.0"
 description = "Visualizing probability distributions."
 readme = "README.md"
 requires-python = ">=3.14"  # floor: PEP 649/749 deferred annotations — class-level self-reference NameErrors on <3.14
@@ -27,14 +27,15 @@ classifiers = [
   "Typing :: Typed",
 ]
 dependencies = [
-  "matplotlib >= 3.10.1",
-  "pythonic-fp.fptools >= 5.4.0",
-  "boring-math-special-functions >= 5.0.0",
+  "matplotlib>=3.10.1",
+  "pythonic-fp-fptools>=6.2.0,<7",
+  "pythonic-fp-iterables>=6.0.0,<7",
+  "boring-math-special-functions>=5.0.0,<6",
 ]
 
 [project.urls]
 Changelog = "https://github.com/grscheller/boring-math-probability-distributions/blob/main/CHANGELOG.md"
-Documentation ="https://grscheller.github.io/boring-math-probability-distributions/release/html/"
+Documentation = "https://grscheller.github.io/boring-math-probability-distributions"
 Homepage = "https://grscheller.github.io/boring-math/"
 Source = "https://github.com/grscheller/boring-math-probability-distributions"
 
@@ -57,6 +58,11 @@ exclude = [
   "docs/",
   "explore/",
   "tests/",
+  "**/.mypy_cache/",
+  "**/.ruff_cache/",
+  "**/.pytest_cache/",
+  "**/__pycache__/",
+  "**/.dmypy.json",
 ]
 
 [tool.mypy]

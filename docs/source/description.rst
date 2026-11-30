@@ -1,7 +1,7 @@
 Description
------------
+===========
 
 .. automodule:: boring_math.probability_distributions
-    :synopsis:
-    :noindex:
-
+    :no-members:
+    :ignore-module-all:
+    :no-index:
