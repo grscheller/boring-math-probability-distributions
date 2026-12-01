@@ -16,8 +16,8 @@
 
 PROJECT_NAME = Probability Distributions
 PYPI_NAME = probability-distributions
-CURR_RELEASE_VERSION = 1.0.0
-PREV_RELEASE_VERSION = 0.8.1
+CURR_RELEASE_VERSION = 5.0.0
+PREV_RELEASE_VERSION = 1.0.0
 
 SPHINXOPTS ?=
 SPHINXBUILD ?= sphinx-build

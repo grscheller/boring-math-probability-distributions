@@ -14,6 +14,41 @@ See [Semantic Versioning 2.0.0](https://semver.org).
 
 ## Releases and other important milestones
 
+### Version 5.0.0 - PyPI release date 2026-12-01
+
+Part of the coordinated boring-math 5.0.0 PyPI release. Start of a
+new rolling release series capped at `>=5.0,<6`.
+
+- requires Python 3.14+, PEP 649/749 deferred annotations
+- declared missing dependency `pythonic-fp-iterables`; 1.0.0
+  imported it without declaring it
+- dependencies capped: pythonic-fp `>=6,<7`,
+  boring-math-special-functions `>=5.0,<6`
+- docstrings brought to the current Sphinx standard
+- docs now built like the Pythonic FP projects: current and
+  previous PyPI releases published on GH-Pages
+
+Also removed `CHANGELOG.rst`. This will break some PyPI CHANGELOG
+links for previous releases.
+
+### Version 1.0.0 - PyPI release date 2026-04-20
+
+Drawing upon special functions.
+
+- added Beta and Poisson distributions, with tests
+- Beta CDF integrated numerically via the trapezoidal method,
+  sample space [0, 1]
+- docstrings homogenized across the boring-math projects
+- pyproject.toml modernized; `[build-system]` moved to the top
+
+### Version 0.8.1 - PyPI release date 2025-10-11
+
+Prepared for Sphinx documentation.
+
+- removed `from __future__ import annotations` imports
+- docstrings updated for Sphinx, fixed a mangled `.. note::` directive
+- pyproject.toml updated for release doc generation
+
 ### Version 0.8.0 - PyPI release date 2025-08-04
 
 Minimal code changes, redid infrastructure similarly to what was
